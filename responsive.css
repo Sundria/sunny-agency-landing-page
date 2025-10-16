@@ -1,0 +1,57 @@
+@media(max-width: 768px) {
+    .nav-bar {
+        padding: 30px;
+    }
+
+    .nav-bar>.nav-bar-desktop {
+        display: none;
+    }
+
+    .nav-bar-mobile {
+        display: block;
+    }
+
+    header {
+        background-image: url('./images/mobile/image-header.jpg');
+    }
+
+    .design {
+        background-image: url('./images/mobile/image-graphic-design.jpg');
+    }
+
+    .photography {
+        background-image: url('./images/mobile/image-photography.jpg');
+    }
+
+    .clients {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .client {
+        flex-basis: 100%;
+    }
+
+    .images-gallery picture {
+        flex-basis: 50%;
+    }
+
+    .wrap-reverse {
+        flex-wrap: wrap-reverse;
+    }
+
+    .card-single picture {
+        flex-basis: 100%;
+    }
+
+    .brand,
+    .audience {
+        flex-basis: 100%;
+        align-items: center;
+    }
+
+    .design,
+    .photography {
+        flex-basis: 100%;
+    }
+}
